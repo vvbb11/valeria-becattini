@@ -24,7 +24,7 @@ ul { list-style: none; }
 
 /* sidebar */
 .side { position: sticky; top: 0; align-self: start; padding: 48px 0; }
-.side img { width: 80%; aspect-ratio: 1; object-fit: cover; object-position: 50% 22%; display: block; filter: grayscale(1); border-radius: 50%; }
+.side img { width: 170px; aspect-ratio: 1; object-fit: cover; object-position: 50% 30%; display: block; filter: grayscale(1); border-radius: 50%; }
 .side .name { font-size: 26px; font-weight: 600; line-height: 1.15; letter-spacing: -.01em; margin-top: 22px; }
 .side .name a { color: var(--ink); }
 .side .name a:hover { text-decoration: none; }
@@ -69,7 +69,7 @@ footer { margin-top: 72px; padding-top: 18px; border-top: 1px solid var(--line);
 /* ---------- small screens ---------- */
 @media (max-width: 860px) {
   .page { grid-template-columns: 1fr; gap: 0; padding: 0 20px; }
-  .side { position: static; padding: 28px 0 0; display: grid; grid-template-columns: 140px minmax(0, 1fr); gap: 0 20px; align-items: center; }
+  .side { position: static; padding: 28px 0 0; display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: 0 18px; align-items: center; }
   .side img { grid-row: span 2; width: 100%; }
   .side .name { margin-top: 0; font-size: 22px; }
   .side .role { margin-top: 2px; font-size: 14px; }
