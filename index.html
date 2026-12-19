@@ -54,7 +54,8 @@
   </section>
 
   <section id="news">
-    <h2>News</h2>
+    <details class="fold">
+      <summary><h2>News</h2></summary>
     <ul class="rows">
       <li><span class="d">Jan 2027</span><span><a href="mindfulness.html">Deepening Awareness</a>, a 6-week online meditation seminar, starts 14 January.</span></li>
       <li><span class="d">2027</span><span>I am now President of the International Society for the Philosophy of the Sciences of the Mind (ISPSM).</span></li>
@@ -65,10 +66,12 @@
       <li><span class="d">Apr 2026</span><span>Invited poster at "Varieties of Externalism", the 2nd XSCAPE workshop (ERC Synergy, PI Andy Clark), University of Sussex.</span></li>
       <li><span class="d">2026</span><span>"Learning to attenuate myself", with M. Lifshitz and M. Miller, out in <a href="https://doi.org/10.1093/nc/niag001" target="_blank" rel="noopener"><em>Neuroscience of Consciousness</em></a>.</span></li>
     </ul>
+    </details>
   </section>
 
   <section id="research">
-    <h2>Research</h2>
+    <details class="fold">
+      <summary><h2>Research</h2></summary>
     <h3>Embodiment, prediction, and the memory of the body</h3>
     <p style="margin-top:8px">My doctoral project uses <em>body memory</em>, the storage and reactivation of past experience through the body's sensorimotor, affective and habitual life, to rethink the mind–body relationship and to ground an integrative model of embodied cognition.</p>
     <p>Body memory is described at length in clinical and phenomenological work but is rarely connected to predictive processing. Bridging the two could give a principled basis for choosing and combining therapies (narrative, somatic, or contemplative) by the level of prediction they target: conceptual, sensorimotor, or interoceptive. This matters for trauma, functional neurological disorders, eating disorders, and dissociation.</p>
@@ -85,10 +88,12 @@
 
     <p class="sub">Collaborators</p>
     <p class="small">Axel Constant (University of Sussex) · Anna De Chino (IUSS Pavia) · Simon Guendelman (Humboldt University) · Julian Kiverstein (Amsterdam UMC) · Alexane Leclerc (INSERM, CEA Saclay) · Michael Lifshitz (McGill University) · Mark Miller (Monash University) · Giulia Piredda (IUSS Pavia) · Nicco Reggente (IACS) · Liberty Severs (Ruhr University Bochum) · Corrado Sinigaglia (University of Milan)</p>
+    </details>
   </section>
 
   <section id="publications">
-    <h2>Publications</h2>
+    <details class="fold">
+      <summary><h2>Publications</h2></summary>
     <ul class="rows">
       <li><span class="d">2026</span><span>
         <strong>Becattini, V.</strong>, Lifshitz, M., &amp; Miller, M. Learning to attenuate myself: A predictive processing account of body-scan meditation and the dissolution of bodily boundaries. <em>Neuroscience of Consciousness.</em>
@@ -109,10 +114,12 @@
       <li><span class="d">2024</span><span>Almeida, I., <strong>Becattini, V.</strong>, Guendelman, S., Leleu, A., Barnby, J. M., &amp; Ciaunica, A. Disintegrated self in time: The effect of depersonalisation experiences on time perspective. Preprint.
         <div class="lk"><a href="https://doi.org/10.31234/osf.io/3qcuw" target="_blank" rel="noopener">PsyArXiv</a></div></span></li>
     </ul>
+    </details>
   </section>
 
   <section id="talks">
-    <h2>Talks &amp; posters</h2>
+    <details class="fold">
+      <summary><h2>Talks &amp; posters</h2></summary>
     <p class="sub" style="margin-top:0">Talks</p>
     <ul class="rows">
       <li><span class="d">2026</span><span>Where is the body in embodied active inference? (with A. Constant)<div class="m">Symposium talk, 4th Annual Online Conference of ISPSM</div></span></li>
@@ -157,18 +164,30 @@
       <li><span class="d">2023</span><span>"It's a Kind of 'Blue' Magic" workshop<div class="m">CFCUL, University of Lisbon</div></span></li>
       <li><span class="d">2023</span><span>AIPA Convention<div class="m">Italian Association of Analytical Psychology</div></span></li>
     </ul>
+    </details>
   </section>
 
   <section id="contact">
-    <h2>Contact</h2>
+    <details class="fold">
+      <summary><h2>Contact</h2></summary>
     <p>I am happy to hear about collaborations, talks, and research on meditation, embodiment, and the self.</p>
     <p><a href="mailto:valeria.becattini@iusspavia.it">valeria.becattini@iusspavia.it</a></p>
     <p class="muted">IUSS Pavia, Piazza della Vittoria 15, 27100 Pavia, Italy</p>
+    </details>
   </section>
 
   <footer>© 2026 Valeria Becattini</footer>
 </main>
 
 </div>
+<script>
+{
+  // open a folded section when its menu link is used, or when the page opens on its #anchor
+  const openFor = id => { const s = document.getElementById(id); const d = s && s.querySelector('details.fold'); if (d) d.open = true; };
+  if (location.hash) openFor(location.hash.slice(1));
+  addEventListener('hashchange', () => openFor(location.hash.slice(1)));
+  document.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener('click', () => openFor(a.getAttribute('href').slice(1))));
+}
+</script>
 </body>
 </html>
